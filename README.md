@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:111111,85:111111,100:E85D04&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:F7F3EC,100:E8E0D4&section=header"/>
 
 # Aditya Kumar 
 Alias Thetsu
@@ -54,4 +54,4 @@ Status      : ██████████████████ ONLINE
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:111111,85:111111,100:E85D04&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:F7F3EC,100:E8E0D4&section=footer"/>
